@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>憲法守護者之屋</title>
+<meta name="description" content="國小六年級社會課「人民的權利與義務」複習闖關遊戲：在憲法守護者之屋的六個房間答題，集滿鑰匙碎片，完成大門挑戰並下載闖關證書。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#3B2A20;--soft:#6A5444;--cream:#FFF7EA;--paper:#FFFDF8;--orange:#E07A3F;--deep:#B4501C;--teal:#2F8F83;--mint:#D6EEEA;--sun:#FFE7A3;--peach:#FFD9C2;--wood:#9A6238;--hand:'LXGW WenKai TC','Noto Sans TC',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#2B1D16;color:var(--ink);font:17px/1.55 'Noto Sans TC',system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+button:focus-visible,input:focus-visible{outline:4px solid #2F8F83;outline-offset:3px}
+h1,h2,h3{font-family:var(--hand);margin:0;line-height:1.15}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 28px;border-radius:999px;background:var(--orange);color:#2B1D16;font-family:var(--hand);font-weight:700;font-size:22px;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
+.btn.alt{background:var(--paper)}
+.btn.teal{background:#8FD3C7}
+.hidden{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ 開始頁 ============ -->
+<style>
+#start{position:fixed;inset:0;overflow:auto;background:radial-gradient(120% 80% at 50% 0%,#5A3A26 0%,#2B1D16 70%);display:flex;align-items:center;justify-content:center;padding:24px}
+.poster{width:min(1040px,100%);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;background:var(--cream);border:4px solid var(--ink);border-radius:32px;box-shadow:0 12px 0 #1a110c;overflow:hidden}
+.poster .art{background:linear-gradient(#F6D9A8,#E9B57E);display:flex;align-items:flex-end;justify-content:center;padding:28px 20px 0;position:relative}
+.poster .art svg{width:100%;max-width:420px;height:auto;display:block}
+.poster .form{padding:36px 36px 32px;display:flex;flex-direction:column;gap:14px}
+.poster h1{font-size:44px;color:var(--ink)}
+.poster .story{color:var(--soft);font-size:18px;margin:0}
+.field{display:flex;flex-direction:column;gap:4px}
+.field label{font-weight:700;font-size:17px}
+.field input{font:inherit;font-size:20px;padding:12px 16px;border-radius:16px;border:3px solid var(--ink);background:var(--paper);color:var(--ink);-webkit-user-select:text;user-select:text;width:100%}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.err{color:#B3261E;font-weight:700;min-height:24px;margin:0;font-size:16px}
+.welcome{background:var(--sun);border:3px solid var(--ink);border-radius:18px;padding:14px 18px;display:flex;flex-direction:column;gap:12px}
+.welcome .btns{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.poster{grid-template-columns:minmax(0,1fr)}.poster .art{max-height:260px;overflow:hidden}.poster h1{font-size:34px}}
+</style>
+<section id="start">
+  <div class="poster">
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 400 420">
+        <rect x="40" y="40" width="320" height="380" rx="18" fill="#7A4A2A"/>
+        <path d="M80 420V150a120 120 0 0 1 240 0v270z" fill="#5A341C"/>
+        <path d="M96 420V156a104 104 0 0 1 104-104v368z" fill="#B97A47" stroke="#3B2A20" stroke-width="6"/>
+        <path d="M304 420V156A104 104 0 0 0 200 52v368z" fill="#C98B5A" stroke="#3B2A20" stroke-width="6"/>
+        <rect x="120" y="190" width="60" height="80" rx="10" fill="none" stroke="#3B2A20" stroke-width="5" opacity=".5"/>
+        <rect x="220" y="190" width="60" height="80" rx="10" fill="none" stroke="#3B2A20" stroke-width="5" opacity=".5"/>
+        <circle cx="200" cy="300" r="34" fill="#F4C54A" stroke="#3B2A20" stroke-width="6"/>
+        <path d="M193 292a7 7 0 1 1 14 0l-3 22h-8z" fill="#3B2A20"/>
+        <g fill="#FFE7A3" stroke="#3B2A20" stroke-width="3">
+          <circle cx="146" cy="120" r="9"/><circle cx="173" cy="96" r="9"/><circle cx="200" cy="88" r="9"/><circle cx="227" cy="96" r="9"/><circle cx="254" cy="120" r="9"/>
+        </g>
+        <rect x="0" y="404" width="400" height="16" fill="#3B2A20"/>
+      </svg>
+    </div>
+    <form class="form" id="startForm" novalidate>
+      <h1>憲法守護者之屋</h1>
+      <p class="story">一棟老房子裡藏著 6 個房間，每個房間都有一個機關。前 5 個房間可以自由選擇順序，全部破解、集滿 5 片鑰匙碎片後，第 6 間「大門挑戰」的門鎖就會打開！<b>只有真正懂得權利與義務的人，才能完成任務。</b></p>
+      <div class="welcome hidden" id="welcome">
+        <b id="welcomeText"></b>
+        <div class="btns">
+          <button type="button" class="btn" id="btnContinue">繼續闖關</button>
+          <button type="button" class="btn alt" id="btnReset1">重新開始</button>
+        </div>
+      </div>
+      <div id="newBox" style="display:flex;flex-direction:column;gap:14px">
+        <div class="row2">
+          <div class="field"><label for="fCls">班級</label><input id="fCls" maxlength="8" placeholder="例如：601" autocomplete="off"></div>
+          <div class="field"><label for="fSeat">座號</label><input id="fSeat" maxlength="2" inputmode="numeric" placeholder="例如：12" autocomplete="off"></div>
+        </div>
+        <div class="field"><label for="fName">姓名</label><input id="fName" maxlength="10" placeholder="請輸入你的名字" autocomplete="off"></div>
+        <p class="err" id="formErr" role="alert"></p>
+        <button type="submit" class="btn" style="font-size:26px;min-height:60px">開始闖關</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ 遊戲畫面 ============ -->
+<style>
+#game{position:fixed;inset:0;display:flex;flex-direction:column;background:#2B1D16}
+.hud{display:flex;align-items:center;gap:14px;padding:10px 16px;background:#3B2A20;color:var(--cream);flex-wrap:wrap}
+.hud .who{font-weight:700;font-size:17px;flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hud .timer{font-family:var(--hand);font-size:24px;font-weight:700;background:#5A3A26;border-radius:12px;padding:2px 14px;font-variant-numeric:tabular-nums}
+.slots{display:flex;gap:6px}
+.slot{width:38px;height:38px;border-radius:50%;border:3px dashed #A98A6E;display:grid;place-items:center}
+.slot svg{width:26px;height:26px;opacity:0;transform:scale(.4);transition:all .4s}
+.slot.on{border:3px solid #F4C54A;background:#5A3A26}
+.slot.on svg{opacity:1;transform:none}
+.hbtn{min-width:48px;min-height:48px;border-radius:14px;background:#5A3A26;color:var(--cream);display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 12px;font-weight:700}
+.hbtn svg{width:24px;height:24px}
+#stage{position:relative;flex:1;overflow:hidden;background:radial-gradient(110% 90% at 50% 30%,#8FC9A8 0%,#6FAE8C 55%,#4F8A6C 100%)}
+#house{position:absolute;inset:0;width:100%;height:100%;display:block}
+#house text{font-family:'Noto Sans TC',sans-serif;font-weight:700;pointer-events:none}
+#house .rm,#house .dr{cursor:pointer}
+#house .pulse{animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.15}50%{opacity:1}}
+#kid .legL,#kid .legR,#kid .armL,#kid .armR{transform-box:fill-box;transform-origin:50% 0}
+#kid.walk .legL{animation:legA .36s ease-in-out infinite alternate}
+#kid.walk .legR{animation:legA .36s ease-in-out infinite alternate-reverse}
+#kid.walk .armL{animation:legA .36s ease-in-out infinite alternate-reverse}
+#kid.walk .armR{animation:legA .36s ease-in-out infinite alternate}
+#kid.walk .bod{animation:bob .18s ease-in-out infinite alternate}
+@keyframes legA{from{transform:rotate(24deg)}to{transform:rotate(-24deg)}}
+@keyframes bob{to{transform:translateY(-3px)}}
+#hint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(59,42,32,.92);color:var(--cream);border-radius:999px;padding:10px 22px;font-weight:700;font-size:18px;z-index:5;max-width:calc(100% - 24px);text-align:center}
+#hint b{color:#F4C54A}
+.toast{position:fixed;left:50%;top:84px;transform:translateX(-50%);background:var(--paper);border:3px solid var(--ink);border-radius:16px;padding:10px 20px;font-weight:700;z-index:95;box-shadow:0 5px 0 var(--ink);animation:tin .3s both;max-width:calc(100% - 24px);text-align:center}
+@keyframes tin{from{opacity:0;transform:translate(-50%,-12px)}}
+/* 房間內 */
+#roomView{position:absolute;inset:0;z-index:6;animation:fade .35s both;overflow:hidden;background:linear-gradient(#F7E2BE,#EFD0A0)}
+#roomView::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12px 12px,rgba(180,80,28,.10) 3px,transparent 4px) 0 0/48px 48px}
+#roomView .wains{position:absolute;left:0;right:0;bottom:16%;height:24%;background:repeating-linear-gradient(90deg,#B87A4B 0 6px,#A96C40 6px 120px);border-top:10px solid #7A4A2A}
+#roomView .flr{position:absolute;left:0;right:0;bottom:0;height:16%;background:repeating-linear-gradient(90deg,#8A5530 0 3px,#A8693D 3px 90px);border-top:6px solid #5A341C}
+#roomView .rtitle{position:absolute;left:50%;top:18px;transform:translateX(-50%);background:var(--ink);color:var(--cream);font-family:var(--hand);font-weight:700;font-size:clamp(22px,3.4vw,32px);border-radius:999px;padding:6px 28px;white-space:nowrap;z-index:2}
+#roomView .back{position:absolute;left:16px;bottom:16px;z-index:3}
+#roomView .rhint{position:absolute;right:16px;bottom:22px;z-index:3;background:rgba(59,42,32,.9);color:var(--cream);border-radius:999px;padding:8px 18px;font-weight:700}
+.obj{position:absolute;display:block;border-radius:18px;--u:8px}
+.obj svg{width:100%;height:100%;display:block;overflow:visible}
+.obj .badge{position:absolute;left:50%;top:-4%;transform:translate(-50%,-100%);background:var(--sun);border:3px solid var(--ink);border-radius:999px;padding:4px 18px;font-weight:700;font-size:20px;white-space:nowrap;box-shadow:0 4px 0 var(--ink);animation:bob2 1.2s ease-in-out infinite}
+.obj.done .badge{background:#BFE8C9;animation:none}
+.obj.active{animation:glow 1.6s ease-in-out infinite}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 0 rgba(255,214,102,0))}50%{filter:drop-shadow(0 0 18px rgba(255,214,102,1))}}
+@keyframes bob2{0%,100%{transform:translate(-50%,-100%)}50%{transform:translate(-50%,-120%)}}
+#roomObj{left:50%;bottom:16%;transform:translateX(-50%);width:min(46vw,52vh);height:min(52vh,60vw)}
+.deco2{position:absolute;pointer-events:none}
+.deco2 svg{width:100%;height:100%}
+.obj .lid,.obj .pull,.obj .sdoor,.obj .shield,.obj .beam,.obj .paper{transition:transform .9s cubic-bezier(.3,1.4,.5,1)}
+.obj .beam{transform-origin:150px 74px;transform:rotate(-12deg)}
+.obj.opened .beam{transform:rotate(0deg)}
+.obj.opened .pull{transform:translateX(26px)}
+.obj.opened .lid{transform:rotate(-28deg)}
+.obj.opened .paper{transform:translateY(-46px)}
+.obj.opened .sdoor{transform:scaleX(.18)}
+.obj.opened .shield{transform:scale(1.18)}
+.burst{position:absolute;inset:-20%;pointer-events:none;background:radial-gradient(circle,rgba(255,231,163,.95),rgba(255,231,163,0) 60%);animation:burst 1s ease-out forwards}
+@keyframes burst{from{opacity:0;transform:scale(.3)}40%{opacity:1}to{opacity:0;transform:scale(1.4)}}
+.gback{align-self:flex-start}
+#rArt{display:block;width:100%;height:100%}
+</style>
+<section id="game" class="hidden">
+  <div class="hud">
+    <div class="who" id="who"></div>
+    <div class="timer" id="timer" aria-label="闖關時間">00:00</div>
+    <div class="slots" id="slots" aria-label="鑰匙碎片"></div>
+    <button class="hbtn" id="btnBag" aria-label="重點卡背包"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="bagCount">0</span></button>
+    <button class="hbtn" id="btnMute" aria-label="音效開關"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><path id="muteWave" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></button>
+  </div>
+  <div id="stage">
+    <svg id="house" viewBox="-430 -120 1110 760" preserveAspectRatio="xMidYMid meet" aria-label="房子平面圖，點房間的門前往闖關"></svg>
+    <div id="hint"></div>
+    <div id="roomView" class="hidden">
+      <div class="wains"></div><div class="flr"></div>
+      <div class="deco2" id="rdA" style="left:6%;top:14%;width:13%;aspect-ratio:160/140"></div>
+      <div class="deco2" id="rdB" style="right:7%;top:12%;width:9%;aspect-ratio:1/1"></div>
+      <div class="rtitle" id="rTitle"></div>
+      <button class="obj" id="roomObj"><span class="badge" id="rBadge"></span><span id="rArt"></span></button>
+      <button class="btn alt back" id="btnBack">← 回到走廊</button>
+      <div class="rhint" id="rHint"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ 彈出視窗 ============ -->
+<style>
+.modal{position:fixed;inset:0;background:rgba(30,20,14,.62);display:flex;align-items:center;justify-content:center;padding:16px;z-index:90;animation:fade .25s both}
+@keyframes fade{from{opacity:0}}
+.panel{width:min(760px,100%);max-height:calc(100% - 8px);overflow:auto;background:var(--cream);border:4px solid var(--ink);border-radius:28px;box-shadow:0 10px 0 #1a110c;padding:26px 28px;display:flex;flex-direction:column;gap:14px;animation:pin .35s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes pin{from{transform:scale(.85);opacity:0}}
+.qhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.qtag{background:var(--ink);color:var(--cream);border-radius:999px;padding:4px 14px;font-weight:700;font-size:15px}
+.qtype{background:var(--sun);border:2px solid var(--ink);border-radius:999px;padding:2px 12px;font-weight:700;font-size:15px}
+.dots{display:flex;gap:6px;margin-left:auto}
+.dots i{width:12px;height:12px;border-radius:50%;background:#E6D3B8;border:2px solid var(--ink)}
+.dots i.on{background:var(--orange)}
+.qtext{font-family:var(--hand);font-size:28px;font-weight:700;line-height:1.4;color:var(--ink);margin:4px 0}
+.opts{display:grid;gap:12px}
+.opt{display:flex;align-items:center;gap:14px;text-align:left;width:100%;min-height:60px;padding:12px 18px;background:var(--paper);border:3px solid var(--ink);border-radius:18px;font-size:20px;box-shadow:0 4px 0 var(--ink);transition:background .2s}
+.opt .k{flex:none;width:36px;height:36px;border-radius:50%;background:var(--peach);border:2px solid var(--ink);display:grid;place-items:center;font-weight:700}
+.opt.sel{background:var(--sun)}
+.opt.sel .k{background:var(--orange)}
+.opt.right{background:#BFE8C9}
+.opt.right .k{background:#5FB477}
+.opt.wrong{animation:shake .45s}
+.opt:disabled{cursor:default}
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.fb{border-radius:18px;padding:14px 18px;font-size:18px;border:3px solid var(--ink)}
+.fb.ok{background:#BFE8C9}
+.fb.no{background:var(--peach)}
+.fb.tip{background:var(--sun)}
+.fb b{font-family:var(--hand);font-size:22px}
+.actions{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap}
+.keycard{background:var(--paper);border:4px solid var(--ink);border-radius:24px;padding:22px 24px;display:flex;gap:18px;align-items:center}
+.keycard svg{flex:none;width:96px;height:96px}
+.keycard h3{font-size:28px;margin-bottom:6px}
+.keycard p{margin:0;font-size:19px;color:var(--soft)}
+.bigtitle{font-size:36px;text-align:center}
+.center{text-align:center;color:var(--soft);margin:0}
+.flykey{position:fixed;width:64px;height:64px;z-index:70;pointer-events:none}
+.baglist{display:grid;gap:12px}
+.baglist .keycard{padding:14px 18px}
+.baglist .keycard svg{width:64px;height:64px}
+.baglist .keycard h3{font-size:22px}
+.baglist .keycard p{font-size:17px}
+.empty{color:var(--soft);text-align:center;padding:20px}
+</style>
+<div id="modalRoot"></div>
+
+<!-- ============ 大門挑戰 ============ -->
+<style>
+#gate{position:fixed;inset:0;z-index:30;background:radial-gradient(120% 90% at 50% 0%,#6A442C,#2B1D16 75%);overflow:auto;padding:20px;display:flex;flex-direction:column;gap:16px;align-items:center}
+#gate h2{color:var(--cream);font-size:38px;text-align:center}
+#gate .sub{color:#F1DCC0;text-align:center;margin:0;font-size:18px}
+.pool{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;min-height:68px;width:min(1100px,100%);padding:14px;border:3px dashed #A98A6E;border-radius:22px}
+.ccard{min-height:56px;padding:8px 20px;border-radius:16px;background:var(--paper);border:3px solid var(--ink);box-shadow:0 4px 0 var(--ink);font-family:var(--hand);font-weight:700;font-size:22px;touch-action:none;display:inline-flex;align-items:center}
+.ccard.sel{background:var(--sun);transform:translateY(-4px)}
+.ccard.dragging{position:relative;z-index:80;pointer-events:none;box-shadow:0 12px 18px rgba(0,0,0,.35)}
+.ccard.placed{box-shadow:0 3px 0 var(--ink);font-size:19px;min-height:44px}
+.ccard.wrong{animation:shake .45s}
+.zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;width:min(1100px,100%)}
+.zone{border:4px solid var(--ink);border-radius:24px;padding:16px;min-height:220px;display:flex;flex-direction:column;gap:10px;align-items:stretch;text-align:left}
+.zone h3{font-size:26px;text-align:center}
+.zone .got{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.zone.hot{outline:5px solid #F4C54A;outline-offset:3px}
+#zR{background:var(--mint)}#zB{background:var(--sun)}#zD{background:var(--peach)}
+.pool.hot{outline:5px solid #F4C54A;outline-offset:3px}
+.pool.emptyp::after{content:"卡片都放好了！點一下放好的卡片可以移回這裡";color:#D8BFA3;font-size:16px;align-self:center}
+.zone{cursor:pointer}
+.ccard.placed{cursor:pointer;pointer-events:auto}
+.gatefoot{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center}
+.gatefoot p{color:#F1DCC0;margin:0;font-weight:700}
+#btnSubmit:disabled{opacity:.45;cursor:not-allowed}
+.gatefb{width:min(1100px,100%);display:grid;gap:10px}
+.gatefb .fb{font-size:19px}
+@media(max-width:700px){.zones{grid-template-columns:minmax(0,1fr)}.zone{min-height:120px}}
+/* 開門 */
+#finale{position:fixed;inset:0;z-index:50;background:#FFF3C4;perspective:1200px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#finale .dl,#finale .dr{position:absolute;top:0;bottom:0;width:50%;background:repeating-linear-gradient(90deg,#B97A47 0 10px,#A96C40 10px 90px);border:6px solid #3B2A20;transition:transform 1.6s cubic-bezier(.5,0,.3,1) .4s}
+#finale .dl{left:0;transform-origin:left center}
+#finale .dr{right:0;transform-origin:right center}
+#finale.open .dl{transform:rotateY(80deg)}
+#finale.open .dr{transform:rotateY(-80deg)}
+#finale h2{font-size:clamp(34px,6vw,64px);color:var(--ink);text-align:center;padding:20px}
+/* 證書頁 */
+#cert{position:fixed;inset:0;z-index:45;overflow:auto;background:radial-gradient(120% 80% at 50% 0%,#5A3A26,#2B1D16 75%);display:flex;flex-direction:column;align-items:center;gap:16px;padding:24px 16px 40px}
+#cert h2{color:var(--cream);font-size:40px;text-align:center}
+#certImg{width:min(1000px,100%);height:auto;border-radius:12px;border:4px solid var(--ink);box-shadow:0 12px 0 #1a110c;background:var(--cream);-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto}
+#cert .note{color:#F1DCC0;margin:0;text-align:center}
+#cert .btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.smallreset{color:#D8BFA3;text-decoration:underline;font-size:15px;min-height:44px}
+</style>
+<section id="gate" class="hidden">
+  <button class="btn alt gback" id="btnGateBack">← 回到走廊</button>
+  <h2>第 6 間・大門挑戰：權利 or 義務？</h2>
+  <p class="sub">把卡片拖到你覺得正確的區域（也可以先點卡片，再點區域）。想換位置時，點一下放好的卡片，它就會回到上面。全部放好後按「送出答案」！</p>
+  <div class="pool" id="pool"></div>
+  <div class="zones">
+    <div class="zone" id="zR" data-z="R" role="button" tabindex="0"><h3>權利</h3><div class="got"></div></div>
+    <div class="zone" id="zB" data-z="B" role="button" tabindex="0"><h3>既是權利，也是義務</h3><div class="got"></div></div>
+    <div class="zone" id="zD" data-z="D" role="button" tabindex="0"><h3>義務</h3><div class="got"></div></div>
+  </div>
+  <div class="gatefoot"><p id="submitInfo"></p><button class="btn" id="btnSubmit" style="font-size:24px;min-height:60px">送出答案</button></div>
+  <div id="gateFb" class="gatefb"></div>
+</section>
+<section id="finale" class="hidden"><h2>大門打開了！<br>六個房間全部闖關成功！</h2><div class="dl"></div><div class="dr"></div></section>
+<section id="cert" class="hidden">
+  <h2>闖關成功！</h2>
+  <img id="certImg" alt="憲法守護者闖關通過證書">
+  <p class="note">在平板上也可以長按證書圖片，選「加入照片」或「儲存影像」。</p>
+  <div class="btns">
+    <button class="btn" id="btnDl" style="font-size:24px;min-height:60px">下載證書（JPG）</button>
+    <button class="btn alt" id="btnBag2">看我的重點卡</button>
+  </div>
+  <button class="smallreset" id="btnReset2">重新開始（會清除這台平板的闖關紀錄）</button>
+</section>
+
+<script>
+{
+/* ---------------- 題目 ---------------- */
+const MECHS=[
+ {id:1,name:'平等天秤',page:'P87',yaw:null,card:'憲法保障人民不論性別、族群或信仰，在法律面前一律平等。依照不同需求提供協助，例如無障礙設施、華語補救教學，才是真正的平等。'},
+ {id:2,name:'自由之書',page:'P88',yaw:0,card:'人民享有居住、宗教信仰、言論、通訊、集會等自由，但自由要以不侵犯他人、不違背社會公共利益為原則。'},
+ {id:3,name:'投票箱',page:'P89',yaw:90,card:'人民可以透過選舉、罷免、參加公務人員考試、擔任公職來參與政治事務，讓政府施政更符合人民需求。'},
+ {id:4,name:'書桌與盾牌',page:'P90',yaw:180,card:'接受國民教育既是權利，也是義務；男性年滿十八歲依法須服兵役，共同守護大家的生命與財產安全。'},
+ {id:5,name:'存錢筒保險箱',page:'P91',yaw:270,card:'人民依法納稅，政府運用稅金興建學校、提供醫療照護、改善交通設施，為大家服務。'}
+];
+const TF=['○ 正確','✗ 不正確'];
+const Q=[
+ {id:'q1',m:1,t:'s',q:'學校替行動不便的同學設置電梯和無障礙坡道，這是在落實哪一種權利？',o:['平等權','自由權','參政權','受國民教育的義務'],a:0,ex:'設置無障礙設施，讓行動不便的同學也能在友善、公平的環境中學習，這是落實平等權。',hint:'翻到課本 P87，看看學校怎麼照顧不同需求的同學。'},
+ {id:'q2',m:1,t:'s',q:'下列哪一個做法，最符合「平等」的精神？',o:['所有學生都用完全一樣的方式學習，不能有例外','依照不同需求提供協助，例如為新住民學生開設華語補救教學','學校資源只照顧人數最多的學生','成績好的學生可以優先使用學校資源'],a:1,ex:'平等不是每個人都一模一樣，而是依照不同需求提供協助，讓每個人都有公平的機會。',hint:'課本 P87：學校會「依照不同需求」提供協助。'},
+ {id:'q3',m:2,t:'s',q:'下列哪一項「不屬於」憲法保障的自由？',o:['選擇要住在哪一個縣市','選擇要不要信仰宗教','和朋友通訊聊天','未經同意，在網路上公開別人的照片和住址'],a:3,ex:'人民可以自由選擇居住地、信仰、與人通訊；但公開別人的照片和住址會侵犯他人，不屬於自由。',hint:'課本 P88：自由以「不侵犯他人」為原則。'},
+ {id:'q4',m:2,t:'tf',q:'小明在網路上散播同學的不實謠言，還說「這是我的言論自由」。這樣說對嗎？',o:TF,a:1,ex:'言論自由不能用來散播不實內容，也不能用來傷害、侮辱他人。',hint:'課本 P88：言論自由要建立在「不傷害他人」的原則上。'},
+ {id:'q5',m:2,t:'s',q:'某個宗教團體半夜在社區大聲敲鑼打鼓，鄰居都睡不著。下列哪一個說法正確？',o:['有宗教自由，所以政府不能管','人民可以自由信仰宗教，但宗教活動不可以造成他人困擾','只要是傳統習俗，有噪音也沒關係','鄰居可以要求政府禁止這個宗教'],a:1,ex:'人民可以自由信仰宗教，但進行宗教活動時，不可以造成其他人的困擾，例如噪音、環境汙染。',hint:'課本 P88 的第 4 張圖說。'},
+ {id:'q6',m:2,t:'s',q:'憲法規定，自由要遵守什麼原則？',o:['只要自己覺得對就可以做','不侵犯他人、不違背社會公共利益','只要沒有人檢舉就沒關係','大多數人同意就可以做'],a:1,ex:'自由並不是想做什麼就能做什麼，憲法規定自由以不侵犯他人、不違背社會公共利益為原則。',hint:'課本 P88 第二段。'},
+ {id:'q7',m:3,t:'s',q:'人民透過投票，選出心目中適合的政治人物，是在行使哪一種權利？',o:['選舉','罷免','集會','擔任公職'],a:0,ex:'透過選舉投票，選出符合心中期待的政策或政治人物。',hint:'課本 P89 的第 5 張圖說。'},
+ {id:'q8',m:3,t:'s',q:'對於不適任的地方首長與民選代表，人民可以用哪一種方式讓他結束職務？',o:['選舉','罷免','集會遊行','向法院提告'],a:1,ex:'對於不適任的地方首長與民選代表，人民可以在罷免通過後，結束其職務。',hint:'課本 P89 的第 6 張圖說。'},
+ {id:'q9',m:3,t:'s',q:'想擔任我國的公職人員，一定要具備什麼條件？',o:['具有我國國籍','曾經擔任民意代表','年滿 18 歲就自動取得','由總統直接指派'],a:0,ex:'要擔任我國公職，需具備我國國籍，並通過國家定期辦理的公務人員考試。',hint:'課本 P89「擔任公職」的說明。'},
+ {id:'q10',m:3,t:'s',q:'下列哪一項「不是」人民參與政治事務的權利？',o:['選舉','罷免','參加公務人員考試','納稅'],a:3,ex:'選舉、罷免、參加公務人員考試都是參與政治事務的權利；納稅則是人民的義務。',hint:'想一想：哪一個是人民「應該做」的事？'},
+ {id:'q11',m:4,t:'s',q:'接受國民教育是──',o:['只是權利','只是義務','既是權利，也是義務','只有想讀書的人才需要'],a:2,ex:'兒童到學校上課，是受教育的權利，也是義務。透過學習增長知識，未來才有能力參與民主社會的運作。',hint:'課本 P90 圖中小朋友說的話。'},
+ {id:'q12',m:4,t:'tf',q:'男性年滿十八歲後依法須服兵役，女性可以依個人意願選擇是否當兵。',o:TF,a:0,ex:'男性年滿十八歲後依法須服兵役，女性則可依個人意願選擇是否當兵，共同守護家園。',hint:'課本 P90 最後一段。'},
+ {id:'q13',m:4,t:'s',q:'國家需要軍隊，最主要的目的是什麼？',o:['維護民眾的生命與財產安全','維持學校的上課秩序','協助政府收稅','讓每個人都學會操作武器'],a:0,ex:'為了維護民眾生命與財產安全，國家需要軍隊保護。',hint:'課本 P90 最後一段的開頭。'},
+ {id:'q14',m:4,t:'m',q:'憲法規定人民應盡的義務有哪些？（請選出 3 個）',o:['接受國民教育','投票','服兵役','參加公務人員考試','納稅'],a:[0,2,4],ex:'依照憲法規定，人民應盡的義務包括：接受國民教育、服兵役與納稅。投票和參加考試是權利。',hint:'課本 P90 第一段的最後一句。'},
+ {id:'q15',m:5,t:'s',q:'統一發票除了可以對獎，也是什麼的證明？',o:['商家向政府繳納稅金的證明','商品通過品質檢驗的證明','消費者自己向政府繳稅的收據','店家合法開店的執照'],a:0,ex:'發票是我們消費的憑證，也是商家向政府繳納稅金的證明。',hint:'課本 P91 發票旁邊的說明。'},
+ {id:'q16',m:5,t:'m',q:'下列哪些情況需要繳稅？（請選出全部正確的）',o:['工作有收入','擁有汽車','擁有房屋','到公園散步'],a:[0,1,2],ex:'工作收入，或是擁有汽車、房屋等財產時，都需要繳稅。到公園散步不用繳稅。',hint:'課本 P91「稅金的來源」。'},
+ {id:'q17',m:5,t:'s',q:'下列哪一項「不是」政府運用稅金在做的事？',o:['興建學校','提供醫療照護','改善交通設施','補貼每個家庭買新手機'],a:3,ex:'政府運用稅金興建學校、提供醫療照護、改善交通設施，推動符合公共利益的政策。',hint:'課本 P91 第一段。'},
+ {id:'q18',m:5,t:'tf',q:'人民享有權利時，可以不管社會秩序，想怎麼做就怎麼做。',o:TF,a:1,ex:'行使權利時不能妨害社會秩序；必要時，國家可依法加以限制。',hint:'課本 P90 第一段。'}
+];
+const CARDS=[
+ {t:'平等權',z:'R'},{t:'選舉',z:'R'},{t:'罷免',z:'R'},{t:'擔任公職',z:'R'},{t:'言論自由',z:'R'},{t:'宗教信仰自由',z:'R'},
+ {t:'服兵役',z:'D'},{t:'納稅',z:'D'},{t:'接受國民教育',z:'B'}
+];
+const ZNAME={R:'權利',D:'義務',B:'既是權利，也是義務'};
+
+/* ---------------- 狀態 ---------------- */
+const KEY='constitutionHouse_v1';
+const fresh=()=>({stage:'start',player:null,done:[],qi:{},ord:{},elapsed:0,at:0,view:'hall',gate:{},cards:[],finished:0,date:'',wrongs:0});
+let S=fresh();
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+try{const r=JSON.parse(localStorage.getItem(KEY)||'null');if(r&&r.stage)S=Object.assign(fresh(),r)}catch(e){}
+
+const $=id=>document.getElementById(id);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const qsOf=m=>Q.filter(q=>q.m===m);
+function ordOf(q){if(q.t==='tf')return [0,1];if(!S.ord[q.id]){S.ord[q.id]=shuffle(q.o.map((_,i)=>i));save()}return S.ord[q.id]}
+
+/* ---------------- 音效 ---------------- */
+let actx=null,muted=false;
+try{muted=localStorage.getItem(KEY+'_mute')==='1'}catch(e){}
+function tone(freqs,dur=.12,type='triangle',gap=.09){if(muted)return;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();freqs.forEach((f,i)=>{const o=actx.createOscillator(),g=actx.createGain();o.type=type;o.frequency.value=f;const t=actx.currentTime+i*gap;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.25,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g).connect(actx.destination);o.start(t);o.stop(t+dur+.05)})}catch(e){}}
+const sfx={ok:()=>tone([660,880],.18),no:()=>tone([220,180],.2,'square',.12),open:()=>tone([523,659,784,1047],.22,'triangle',.11),click:()=>tone([520],.06),win:()=>tone([523,659,784,1047,1319,1568],.3,'triangle',.13)};
+function setMute(){$('muteWave').style.opacity=muted?.15:1;$('btnMute').setAttribute('aria-pressed',muted?'true':'false')}
+
+/* ---------------- 圖案 ---------------- */
+const KEYSVG='<svg viewBox="0 0 40 40"><circle cx="13" cy="20" r="9" fill="#F4C54A" stroke="#3B2A20" stroke-width="3"/><circle cx="13" cy="20" r="3" fill="#3B2A20"/><path d="M21 20h15v6M30 20v5" fill="none" stroke="#3B2A20" stroke-width="4" stroke-linecap="round"/></svg>';
+const ART={
+1:`<svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMax meet">
+ <rect x="20" y="205" width="260" height="22" rx="8" fill="#8A5530" stroke="#3B2A20" stroke-width="5"/>
+ <rect x="45" y="225" width="20" height="75" fill="#7A4A2A" stroke="#3B2A20" stroke-width="5"/><rect x="235" y="225" width="20" height="75" fill="#7A4A2A" stroke="#3B2A20" stroke-width="5"/>
+ <path d="M130 205h40l-8-22h-24z" fill="#C98B5A" stroke="#3B2A20" stroke-width="5"/>
+ <rect x="144" y="70" width="12" height="115" fill="#C98B5A" stroke="#3B2A20" stroke-width="5"/>
+ <g class="beam">
+  <rect x="50" y="66" width="200" height="14" rx="7" fill="#F4C54A" stroke="#3B2A20" stroke-width="5"/>
+  <path d="M65 80l-22 50M65 80l22 50M235 80l-22 50M235 80l22 50" stroke="#3B2A20" stroke-width="3"/>
+  <path d="M33 130h64a32 18 0 0 1-64 0z" fill="#8FD3C7" stroke="#3B2A20" stroke-width="5"/>
+  <path d="M203 130h64a32 18 0 0 1-64 0z" fill="#FFB38A" stroke="#3B2A20" stroke-width="5"/>
+ </g>
+ <circle cx="150" cy="66" r="12" fill="#E07A3F" stroke="#3B2A20" stroke-width="5"/>
+</svg>`,
+2:`<svg viewBox="0 0 220 300" preserveAspectRatio="xMidYMax meet">
+ <rect x="10" y="10" width="200" height="290" rx="10" fill="#8A5530" stroke="#3B2A20" stroke-width="6"/>
+ <rect x="24" y="24" width="172" height="262" fill="#5A341C"/>
+ <g stroke="#3B2A20" stroke-width="4">
+ <rect x="30" y="40" width="20" height="60" fill="#8FD3C7"/><rect x="50" y="34" width="18" height="66" fill="#F4C54A"/><rect x="68" y="44" width="22" height="56" fill="#FFB38A"/><rect x="92" y="38" width="16" height="62" fill="#E9894F"/><rect x="140" y="50" width="22" height="50" fill="#8FD3C7"/><rect x="162" y="40" width="26" height="60" fill="#FFF3C4"/>
+ <rect x="30" y="128" width="26" height="62" fill="#FFF3C4"/><rect x="56" y="122" width="20" height="68" fill="#8FD3C7"/><rect x="128" y="132" width="20" height="58" fill="#F4C54A"/><rect x="148" y="126" width="22" height="64" fill="#FFB38A"/><rect x="170" y="136" width="18" height="54" fill="#8FD3C7"/>
+ <rect x="30" y="222" width="22" height="58" fill="#E9894F"/><rect x="52" y="214" width="18" height="66" fill="#F4C54A"/><rect x="100" y="220" width="24" height="60" fill="#8FD3C7"/><rect x="124" y="228" width="20" height="52" fill="#FFF3C4"/><rect x="144" y="216" width="22" height="64" fill="#FFB38A"/>
+ </g>
+ <rect x="24" y="100" width="172" height="10" fill="#8A5530"/><rect x="24" y="190" width="172" height="10" fill="#8A5530"/>
+ <g class="pull"><rect x="80" y="118" width="40" height="72" rx="4" fill="#C0392B" stroke="#3B2A20" stroke-width="5"/><path d="M90 140h20M90 152h20" stroke="#F4C54A" stroke-width="4"/></g>
+</svg>`,
+3:`<svg viewBox="0 0 240 260" preserveAspectRatio="xMidYMax meet">
+ <rect x="20" y="190" width="200" height="18" rx="6" fill="#8A5530" stroke="#3B2A20" stroke-width="5"/>
+ <rect x="40" y="206" width="16" height="54" fill="#7A4A2A" stroke="#3B2A20" stroke-width="5"/><rect x="184" y="206" width="16" height="54" fill="#7A4A2A" stroke="#3B2A20" stroke-width="5"/>
+ <g class="paper"><rect x="100" y="70" width="40" height="52" rx="4" fill="#FFFDF8" stroke="#3B2A20" stroke-width="4"/><path d="M110 88l8 8 14-16" fill="none" stroke="#E07A3F" stroke-width="5" stroke-linecap="round"/></g>
+ <rect x="50" y="96" width="140" height="94" rx="10" fill="#8FD3C7" stroke="#3B2A20" stroke-width="6"/>
+ <rect x="80" y="126" width="80" height="40" rx="8" fill="#FFFDF8" stroke="#3B2A20" stroke-width="4"/>
+ <path d="M94 146h52" stroke="#E07A3F" stroke-width="6" stroke-linecap="round"/>
+ <g class="lid" style="transform-origin:50px 96px"><rect x="44" y="80" width="152" height="20" rx="6" fill="#2F8F83" stroke="#3B2A20" stroke-width="6"/><rect x="96" y="86" width="48" height="8" rx="4" fill="#3B2A20"/></g>
+</svg>`,
+4:`<svg viewBox="0 0 280 300" preserveAspectRatio="xMidYMax meet">
+ <g class="shield" style="transform-origin:140px 70px"><path d="M140 20l50 16v36c0 34-22 54-50 66-28-12-50-32-50-66V36z" fill="#8FD3C7" stroke="#3B2A20" stroke-width="6"/><path d="M140 44l8 16 18 2-13 12 4 18-17-9-17 9 4-18-13-12 18-2z" fill="#F4C54A" stroke="#3B2A20" stroke-width="3"/></g>
+ <rect x="10" y="190" width="260" height="20" rx="6" fill="#8A5530" stroke="#3B2A20" stroke-width="5"/>
+ <rect x="20" y="208" width="80" height="92" fill="#A96C40" stroke="#3B2A20" stroke-width="5"/><rect x="34" y="226" width="52" height="24" rx="4" fill="#C98B5A" stroke="#3B2A20" stroke-width="4"/><rect x="34" y="262" width="52" height="24" rx="4" fill="#C98B5A" stroke="#3B2A20" stroke-width="4"/>
+ <rect x="250" y="208" width="16" height="92" fill="#7A4A2A" stroke="#3B2A20" stroke-width="5"/>
+ <rect x="140" y="160" width="80" height="14" rx="3" fill="#FFB38A" stroke="#3B2A20" stroke-width="4"/><rect x="146" y="146" width="70" height="14" rx="3" fill="#F4C54A" stroke="#3B2A20" stroke-width="4"/><rect x="138" y="174" width="86" height="16" rx="3" fill="#8FD3C7" stroke="#3B2A20" stroke-width="4"/>
+ <path d="M110 186l10-40 8 2-8 38z" fill="#E07A3F" stroke="#3B2A20" stroke-width="3"/>
+</svg>`,
+5:`<svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMax meet">
+ <ellipse cx="120" cy="72" rx="58" ry="40" fill="#FFB38A" stroke="#3B2A20" stroke-width="6"/>
+ <rect x="104" y="34" width="32" height="7" rx="3" fill="#3B2A20"/><circle cx="160" cy="66" r="5" fill="#3B2A20"/>
+ <ellipse cx="176" cy="80" rx="13" ry="11" fill="#FF9A6B" stroke="#3B2A20" stroke-width="5"/><path d="M80 44l-8-16 22 8z" fill="#FF9A6B" stroke="#3B2A20" stroke-width="5"/>
+ <rect x="84" y="104" width="14" height="14" fill="#FFB38A" stroke="#3B2A20" stroke-width="4"/><rect x="142" y="104" width="14" height="14" fill="#FFB38A" stroke="#3B2A20" stroke-width="4"/>
+ <rect x="30" y="116" width="180" height="184" rx="14" fill="#6B7B83" stroke="#3B2A20" stroke-width="6"/>
+ <rect x="48" y="134" width="144" height="148" rx="8" fill="#F4C54A" stroke="#3B2A20" stroke-width="4"/>
+ <g class="sdoor" style="transform-origin:48px 208px"><rect x="48" y="134" width="144" height="148" rx="8" fill="#8E9DA4" stroke="#3B2A20" stroke-width="5"/><circle cx="120" cy="208" r="30" fill="#C4CDD1" stroke="#3B2A20" stroke-width="5"/><path d="M120 182v52M94 208h52" stroke="#3B2A20" stroke-width="5"/><rect x="170" y="190" width="10" height="36" rx="4" fill="#3B2A20"/></g>
+</svg>`,
+door:`<svg viewBox="0 0 260 360" preserveAspectRatio="xMidYMax meet">
+ <path d="M10 360V120a120 120 0 0 1 240 0v240z" fill="#5A341C"/>
+ <path d="M26 360V126a104 104 0 0 1 104-104v338z" fill="#B97A47" stroke="#3B2A20" stroke-width="6"/>
+ <path d="M234 360V126A104 104 0 0 0 130 22v338z" fill="#C98B5A" stroke="#3B2A20" stroke-width="6"/>
+ <circle cx="130" cy="230" r="30" fill="#F4C54A" stroke="#3B2A20" stroke-width="6"/><path d="M124 222a6 6 0 1 1 12 0l-3 20h-6z" fill="#3B2A20"/>
+ <g id="doorLights" stroke="#3B2A20" stroke-width="3"></g>
+</svg>`
+};
+const DOORDOTS=[[76,98],[103,72],[130,62],[157,72],[184,98]];
+const DECO={
+clock:`<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#FFFDF8" stroke="#3B2A20" stroke-width="7"/><path d="M50 50V24M50 50l16 10" stroke="#3B2A20" stroke-width="6" stroke-linecap="round"/></svg>`,
+plant:`<svg viewBox="0 0 100 160"><path d="M50 100C30 70 10 70 6 40c24 4 40 24 44 60zM50 100C70 60 90 56 96 24 70 32 54 60 50 100zM50 100c-4-30 0-60 4-90 10 30 6 60-4 90z" fill="#5FB477" stroke="#3B2A20" stroke-width="4"/><path d="M24 100h52l-8 60H32z" fill="#E07A3F" stroke="#3B2A20" stroke-width="5"/></svg>`,
+window:`<svg viewBox="0 0 160 140"><rect x="6" y="6" width="148" height="128" rx="8" fill="#BFE3F0" stroke="#3B2A20" stroke-width="7"/><circle cx="116" cy="44" r="16" fill="#F4C54A"/><path d="M6 100c30-20 60-24 90-10s40 6 58-6v50H6z" fill="#8FD3C7"/><path d="M80 6v128M6 70h148" stroke="#3B2A20" stroke-width="6"/></svg>`,
+frame:`<svg viewBox="0 0 140 110"><rect x="5" y="5" width="130" height="100" rx="6" fill="#FFF3C4" stroke="#7A4A2A" stroke-width="9"/><path d="M36 30h68M36 48h68M36 66h50" stroke="#B4501C" stroke-width="7" stroke-linecap="round"/><circle cx="104" cy="78" r="12" fill="#E07A3F"/></svg>`,
+poster:`<svg viewBox="0 0 120 150"><rect x="5" y="5" width="110" height="140" rx="8" fill="#FFFDF8" stroke="#3B2A20" stroke-width="6"/><rect x="30" y="50" width="60" height="50" rx="6" fill="#8FD3C7" stroke="#3B2A20" stroke-width="5"/><path d="M42 70l12 12 22-24" fill="none" stroke="#E07A3F" stroke-width="7" stroke-linecap="round"/><path d="M30 120h60" stroke="#3B2A20" stroke-width="6" stroke-linecap="round"/><path d="M40 28h40" stroke="#B4501C" stroke-width="8" stroke-linecap="round"/></svg>`,
+rug:`<svg viewBox="0 0 200 60"><ellipse cx="100" cy="30" rx="96" ry="26" fill="#E9894F" stroke="#3B2A20" stroke-width="5"/><ellipse cx="100" cy="30" rx="70" ry="16" fill="none" stroke="#FFE7A3" stroke-width="5"/></svg>`
+};
+
+/* ---------------- 房子 ---------------- */
+$('slots').innerHTML=MECHS.map((_,i)=>`<div class="slot" id="slot${i}">${KEYSVG}</div>`).join('');
+const T=50,HW=15,HD=9,CY1=3.6,CY2=5.4,CM=4.5,DH=1.55;
+const P=(x,y,z=0)=>[(x-y)*0.866*T,(x+y)*0.5*T-z*T];
+const pts=a=>a.map(p=>P(...p).map(v=>v.toFixed(1)).join(',')).join(' ');
+const poly=(a,fill,extra='')=>`<polygon points="${pts(a)}" fill="${fill}" stroke="#3B2A20" stroke-width="3" stroke-linejoin="round" ${extra}/>`;
+const wallX=(x0,x1,y,h,f)=>poly([[x0,y,0],[x1,y,0],[x1,y,h],[x0,y,h]],f);
+const wallY=(x,y0,y1,h,f)=>poly([[x,y0,0],[x,y1,0],[x,y1,h],[x,y0,h]],f);
+const ROOMS=[
+ {id:1,x0:0,x1:5,top:true,col:'#CDEBE5'},
+ {id:2,x0:5,x1:10,top:true,col:'#FFE7A3'},
+ {id:3,x0:10,x1:15,top:true,col:'#FFD9C2'},
+ {id:4,x0:0,x1:5,top:false,col:'#FFE7A3'},
+ {id:5,x0:5,x1:10,top:false,col:'#CDEBE5'},
+ {id:6,x0:10,x1:15,top:false,col:'#F6C77E'}];
+ROOMS.forEach(r=>{r.cx=(r.x0+r.x1)/2;r.cy=r.top?CY1/2:(CY2+HD)/2;r.dy=r.top?CY1:CY2});
+const RNAME=id=>id===6?'大門挑戰':MECHS[id-1].name;
+const isDone=id=>S.done.includes(id);
+const gateOpen=()=>S.done.length>=5;
+const nest=(svg,x,y,w,h)=>svg.replace('<svg ',`<svg x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w}" height="${h}" `);
+
+function roomSVG(r){const c=P(r.cx,r.cy);const done=isDone(r.id),locked=r.id===6&&!gateOpen();
+ let s=`<g class="rm" data-r="${r.id}">`+poly(r.top?[[r.x0,0],[r.x1,0],[r.x1,CY1],[r.x0,CY1]]:[[r.x0,CY2],[r.x1,CY2],[r.x1,HD],[r.x0,HD]],r.col);
+ s+=poly(r.top?[[r.x0+.5,.5],[r.x1-.5,.5],[r.x1-.5,CY1-.5],[r.x0+.5,CY1-.5]]:[[r.x0+.5,CY2+.5],[r.x1-.5,CY2+.5],[r.x1-.5,HD-.5],[r.x0+.5,HD-.5]],'rgba(255,253,248,.35)','stroke-dasharray="6 8" stroke-width="2"');
+ const art=r.id===6?ART.door:ART[r.id];
+ s+=nest(art,c[0]-62,c[1]-112,124,124);
+ return s+'</g>'}
+function labelSVG(r){const c=P(r.cx,r.cy);const done=isDone(r.id),locked=r.id===6&&!gateOpen();
+ const lab=r.id===6?'第6間　大門挑戰':`機關${r.id}　${RNAME(r.id)}`;const tag=done?'✔ ':locked?'🔒 ':'';
+ const w=(lab.length+(tag?1.4:0))*17+28;const bg=done?'#BFE8C9':locked?'#E6D3B8':'#FFFDF8';const y=c[1]+(r.top?-150:18);
+ return `<g class="rm" data-r="${r.id}"><rect x="${(c[0]-w/2).toFixed(1)}" y="${y.toFixed(1)}" width="${w}" height="36" rx="18" fill="${bg}" stroke="#3B2A20" stroke-width="3"/><text x="${c[0].toFixed(1)}" y="${(y+24).toFixed(1)}" text-anchor="middle" font-size="18" fill="#3B2A20">${tag}${lab}</text></g>`}
+function doorSVG(r){const done=isDone(r.id),locked=r.id===6&&!gateOpen(),a=r.cx-.75,b=r.cx+.75,y=r.dy;
+ const avail=!done&&!locked;const leaf=done?'#FFE9A8':locked?'#7E5A40':'#C98B5A';
+ let s=`<g class="dr" data-r="${r.id}">`;
+ if(avail)s+=`<polygon class="pulse" points="${pts([[a-.12,y,0],[b+.12,y,0],[b+.12,y,DH+.12],[a-.12,y,DH+.12]])}" fill="none" stroke="#FFD34D" stroke-width="10" stroke-linejoin="round"/>`;
+ s+=poly([[a-.1,y,0],[b+.1,y,0],[b+.1,y,DH+.1],[a-.1,y,DH+.1]],'#5A341C');
+ s+=poly([[a,y,0],[b,y,0],[b,y,DH],[a,y,DH]],leaf);
+ if(!done){const k=P(b-.28,y,.75);s+=`<circle cx="${k[0].toFixed(1)}" cy="${k[1].toFixed(1)}" r="5" fill="#F4C54A" stroke="#3B2A20" stroke-width="2"/>`}
+ const sg=P(r.cx,y,DH+.55);const col=done?'#5FB477':locked?'#A98A6E':'#E07A3F';
+ s+=`<circle cx="${sg[0].toFixed(1)}" cy="${sg[1].toFixed(1)}" r="19" fill="${col}" stroke="#3B2A20" stroke-width="3"/><text x="${sg[0].toFixed(1)}" y="${(sg[1]+7).toFixed(1)}" text-anchor="middle" font-size="${done||locked?17:20}" fill="#FFFDF8">${done?'✔':locked?'🔒':r.id}</text>`;
+ return s+'</g>'}
+function corridorWall(y,h,rooms){let s='',x=0;rooms.forEach(r=>{s+=wallX(x,r.cx-.85,y,h,'#F2D3A6');x=r.cx+.85});s+=wallX(x,HW,y,h,'#F2D3A6');return s}
+function renderHouse(){const top=ROOMS.filter(r=>r.top),bot=ROOMS.filter(r=>!r.top);
+ let s='';
+ s+=poly([[-.4,-.4],[HW+.6,-.4],[HW+.6,HD+.6],[-.4,HD+.6]],'rgba(43,29,22,.25)','stroke="none"');
+ s+=wallX(0,HW,0,1.4,'#F2D3A6')+wallY(0,0,CY1,1.4,'#E8C08E')+wallY(0,CY2,HD,1.4,'#E8C08E');
+ [[1.2,.55],[6.3,.55],[11.2,.55]].forEach(([x])=>{const o=P(x,0,1.2);s+=`<g transform="matrix(.866,.5,0,1,${o[0].toFixed(1)},${o[1].toFixed(1)})">${nest(DECO.frame,0,0,62,48)}</g>`});
+ s+=poly([[0,CY1],[HW,CY1],[HW,CY2],[0,CY2]],'#B87A4B');
+ for(let x=1;x<HW;x+=1)s+=`<polyline points="${pts([[x,CY1],[x,CY2]])}" stroke="#A96C40" stroke-width="2" fill="none"/>`;
+ s+=poly([[.6,CM-.38],[HW-.6,CM-.38],[HW-.6,CM+.38],[.6,CM+.38]],'#E07A3F','stroke-width="2"');
+ s+=poly([[.9,CM-.22],[HW-.9,CM-.22],[HW-.9,CM+.22],[.9,CM+.22]],'none','stroke="#FFE7A3" stroke-width="2" stroke-dasharray="10 8"');
+ 
+ top.forEach(r=>{s+=roomSVG(r)});
+ s+=wallY(5,0,CY1,.9,'#E8C08E')+wallY(10,0,CY1,.9,'#E8C08E');
+ s+=corridorWall(CY1,.7,top);top.forEach(r=>{s+=doorSVG(r)});
+ const pl=P(HW-.5,CM-.6);s+=nest(DECO.plant,pl[0]-20,pl[1]-62,40,64);
+ s+=corridorWall(CY2,.7,bot);bot.forEach(r=>{s+=doorSVG(r)});
+ bot.forEach(r=>{s+=roomSVG(r)});
+ s+=wallY(5,CY2,HD,.5,'#E8C08E')+wallY(10,CY2,HD,.5,'#E8C08E');
+ s+=wallX(0,HW,HD,.3,'#F2D3A6')+wallY(HW,0,HD,.3,'#E8C08E');
+ ROOMS.forEach(r=>{s+=labelSVG(r)});
+ const en=P(-.2,CM);s+=`<text x="${(en[0]-14).toFixed(1)}" y="${(en[1]+6).toFixed(1)}" text-anchor="end" font-size="20" fill="#FFFDF8" stroke="#3B2A20" stroke-width="5" paint-order="stroke">入口 →</text>`;
+ s+='<g id="kidLayer"></g>';
+ $('house').innerHTML=s;$('kidLayer').appendChild(kid);placeKid()}
+
+/* 小朋友 */
+const NS='http://www.w3.org/2000/svg';
+const kid=document.createElementNS(NS,'g');kid.id='kid';
+kid.innerHTML=`<g id="kidS"><ellipse cx="0" cy="0" rx="17" ry="6" fill="rgba(43,29,22,.28)"/>
+<g class="legL"><rect x="-9" y="-26" width="8" height="24" rx="4" fill="#3B5A8C" stroke="#3B2A20" stroke-width="2.5"/></g>
+<g class="legR"><rect x="1" y="-26" width="8" height="24" rx="4" fill="#3B5A8C" stroke="#3B2A20" stroke-width="2.5"/></g>
+<g class="bod"><rect x="-20" y="-55" width="10" height="24" rx="4" fill="#2F8F83" stroke="#3B2A20" stroke-width="2.5"/>
+<g class="armL"><rect x="-15" y="-52" width="7" height="22" rx="3.5" fill="#FFD9B8" stroke="#3B2A20" stroke-width="2.5"/></g>
+<rect x="-13" y="-56" width="26" height="32" rx="10" fill="#E07A3F" stroke="#3B2A20" stroke-width="2.5"/>
+<g class="armR"><rect x="8" y="-52" width="7" height="22" rx="3.5" fill="#FFD9B8" stroke="#3B2A20" stroke-width="2.5"/></g>
+<circle cx="0" cy="-72" r="17" fill="#FFD9B8" stroke="#3B2A20" stroke-width="2.5"/>
+<path d="M-17 -74c0-14 10-20 19-19 9 0 16 7 15 16-7-5-15-6-22-3-4 2-8 4-12 6z" fill="#3B2A20"/>
+<circle cx="5" cy="-70" r="2.3" fill="#3B2A20"/><circle cx="12" cy="-70" r="2.3" fill="#3B2A20"/><path d="M6 -63q4 3 7 0" stroke="#3B2A20" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="14" cy="-65" r="3" fill="#FFB38A" opacity=".8"/></g></g>`;
+let K={x:.8,y:CM},face=1,busy=false;
+function placeKid(){const p=P(K.x,K.y);kid.setAttribute('transform',`translate(${p[0].toFixed(1)},${p[1].toFixed(1)})`);kid.querySelector('#kidS').setAttribute('transform',`scale(${face},1)`)}
+const reduce=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+async function walk(path){kid.classList.add('walk');
+ for(const t of path){const f={...K},d=Math.hypot(t.x-f.x,t.y-f.y);if(d<.01)continue;
+  const sx=P(t.x,t.y)[0]-P(f.x,f.y)[0];if(Math.abs(sx)>1)face=sx>0?1:-1;
+  const dur=reduce()?0:d/4.2*1000;const t0=performance.now();
+  await new Promise(res=>{const step=now=>{const k=dur?Math.min(1,(now-t0)/dur):1;K={x:f.x+(t.x-f.x)*k,y:f.y+(t.y-f.y)*k};placeKid();k<1?requestAnimationFrame(step):res()};requestAnimationFrame(step)})}
+ kid.classList.remove('walk')}
+const thr=r=>({x:r.cx,y:r.top?CY1+.3:CY2-.3});
+async function goRoom(id){if(busy)return;const r=ROOMS[id-1];busy=true;sfx.click();
+ const path=[];if(Math.abs(K.y-CM)>.01)path.push({x:K.x,y:CM});path.push({x:r.cx,y:CM},thr(r));
+ await walk(path);S.at=id;save();
+ if(id===6&&!gateOpen()){sfx.no();const left=MECHS.filter(m=>!isDone(m.id)).map(m=>'機關'+m.id).join('、');toast(`門鎖著！還需要 ${5-S.done.length} 片鑰匙碎片（還沒完成：${left}）`);busy=false;return}
+ await walk([{x:r.cx,y:r.top?CY1-.4:CY2+.4}]);kid.style.opacity=0;await sleep(150);
+ busy=false;if(id===6)openGate();else openRoom(id)}
+async function backToHall(id){const r=ROOMS[id-1];$('roomView').classList.add('hidden');$('gate').classList.add('hidden');S.view='hall';S.at=id;save();refresh();
+ K={x:r.cx,y:r.top?CY1-.3:CY2+.3};placeKid();kid.style.opacity=1;busy=true;await walk([{x:r.cx,y:CM}]);busy=false;updateHint();
+ if(gateOpen()&&!S.toldGate){S.toldGate=true;save();sfx.win();toast('五片鑰匙碎片集滿了！第 6 間「大門挑戰」的門鎖打開了！')}}
+$('house').addEventListener('click',e=>{const g=e.target.closest('[data-r]');if(g)goRoom(+g.dataset.r)});
+
+/* 房間內 */
+const RDECO={1:['window','clock'],2:['frame','clock'],3:['poster','clock'],4:['window','clock'],5:['frame','clock']};
+let curRoom=0;
+function openRoom(id){curRoom=id;S.view='room';S.at=id;save();const m=MECHS[id-1];$('roomView').classList.remove('hidden');
+ $('rTitle').textContent=`機關${id}・${m.name}`;$('rArt').innerHTML=ART[id];$('rdA').innerHTML=DECO[RDECO[id][0]];$('rdB').innerHTML=DECO[RDECO[id][1]];
+ $('rdA').style.aspectRatio=RDECO[id][0]==='window'?'160/140':RDECO[id][0]==='poster'?'120/150':'140/110';
+ const o=$('roomObj'),d=isDone(id);o.className='obj '+(d?'done opened':'active');
+ $('rBadge').textContent=d?'✔ 已完成（點我看重點卡）':'點我開始挑戰！';$('rHint').textContent=d?'這個機關已經完成囉！':`課本 ${m.page}`;
+ o.setAttribute('aria-label',d?m.name+'，已完成，點我看重點卡':m.name+'，點我開始答題')}
+$('roomObj').onclick=()=>{const m=MECHS[curRoom-1];sfx.click();if(isDone(curRoom))showCard(m,false);else openQuiz(m)};
+$('btnBack').onclick=()=>{sfx.click();backToHall(curRoom)};
+
+/* 狀態顯示 */
+function refresh(){MECHS.forEach((m,i)=>$('slot'+i).classList.toggle('on',isDone(m.id)));$('bagCount').textContent=S.cards.length;renderHouse();updateHint()}
+function updateHint(){const left=MECHS.filter(m=>!isDone(m.id));
+ $('hint').innerHTML=gateOpen()?'鑰匙碎片集滿了！快去<b>第 6 間「大門挑戰」</b>！':`點一扇門，小朋友就會走過去！還沒完成：<b>${left.map(m=>'機關'+m.id).join('、')}</b>`}
+function toast(msg){document.querySelectorAll('.toast').forEach(t=>t.remove());const t=document.createElement('div');t.className='toast';t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2800)}
+
+/* ---------------- 答題 ---------------- */
+const modalRoot=$('modalRoot');
+function modal(html){modalRoot.innerHTML='<div class="modal" role="dialog" aria-modal="true"><div class="panel">'+html+'</div></div>';return modalRoot.querySelector('.panel')}
+const closeModal=()=>{modalRoot.innerHTML=''};
+let wrong=0,picked=new Set();
+const qiOf=id=>S.qi[id]||0;
+function openQuiz(m){const list=qsOf(m.id);if(qiOf(m.id)>=list.length)S.qi[m.id]=0;wrong=0;picked=new Set();renderQ(m,list)}
+function renderQ(m,list){const qi=qiOf(m.id),q=list[qi];const ord=ordOf(q);
+ const label=q.t==='tf'?'是非題':q.t==='m'?'複選題':'選擇題';
+ const p=modal(`<div class="qhead"><span class="qtag">機關${m.id}・${esc(m.name)}（${m.page}）</span><span class="qtype">${label}</span><div class="dots">${list.map((_,i)=>`<i class="${i<=qi?'on':''}"></i>`).join('')}</div></div>
+ <p class="qtext">${esc(q.q)}</p>
+ <div class="opts">${ord.map((oi,i)=>`<button class="opt" data-i="${oi}"><span class="k">${q.t==='tf'?(oi===0?'○':'✗'):'ABCDE'[i]}</span><span>${esc(q.t==='tf'?q.o[oi].slice(2):q.o[oi])}</span></button>`).join('')}</div>
+ <div id="fb"></div>
+ <div class="actions">${q.t==='m'?'<button class="btn" id="btnCheck">確定答案</button>':''}<button class="btn alt" id="btnLater">先離開</button></div>`);
+ p.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;
+  if(q.t==='m'){b.classList.toggle('sel');b.classList.contains('sel')?picked.add(i):picked.delete(i);return}
+  judge(q,m,list,i===q.a,[b])});
+ if(q.t==='m')$('btnCheck').onclick=()=>{if(!picked.size){toast('請先選擇答案喔！');return}const ok=picked.size===q.a.length&&q.a.every(x=>picked.has(x));judge(q,m,list,ok,[...p.querySelectorAll('.opt.sel')])};
+ $('btnLater').onclick=closeModal}
+function judge(q,m,list,ok,btns){const fb=$('fb'),p=modalRoot.querySelector('.panel');
+ if(ok){sfx.ok();p.querySelectorAll('.opt').forEach(b=>{b.disabled=true;const i=+b.dataset.i;if(q.t==='m'?q.a.includes(i):i===q.a)b.classList.add('right')});
+  fb.innerHTML=`<div class="fb ok"><b>答對了！</b><br>${esc(q.ex)}</div>`;
+  const last=qiOf(m.id)>=list.length-1;const act=p.querySelector('.actions');act.innerHTML=`<button class="btn" id="btnNext">${last?'打開機關！':'下一題 →'}</button>`;
+  $('btnNext').onclick=()=>{if(last){S.qi[m.id]=0;if(!isDone(m.id))S.done.push(m.id);save();closeModal();unlock(m)}else{S.qi[m.id]=qiOf(m.id)+1;save();wrong=0;picked=new Set();renderQ(m,list)}};$('btnNext').focus()}
+ else{sfx.no();wrong++;S.wrongs=(S.wrongs||0)+1;save();btns.forEach(b=>{b.classList.remove('wrong');void b.offsetWidth;b.classList.add('wrong')});
+  if(q.t==='m'){p.querySelectorAll('.opt.sel').forEach(b=>b.classList.remove('sel'));picked=new Set()}
+  fb.innerHTML=wrong>=2?`<div class="fb tip"><b>提示</b><br>${esc(q.hint)}</div>`:`<div class="fb no"><b>再想想看！</b></div>`}}
+
+/* ---------------- 開鎖、碎片、重點卡 ---------------- */
+async function unlock(m){const el=$('roomObj');await sleep(150);
+ sfx.open();el.classList.remove('active');el.classList.add('opened');const b=document.createElement('div');b.className='burst';el.appendChild(b);setTimeout(()=>b.remove(),1100);
+ await sleep(900);const r=el.getBoundingClientRect(),slot=$('slot'+(m.id-1)).getBoundingClientRect();
+ const k=document.createElement('div');k.className='flykey';k.innerHTML=KEYSVG;document.body.appendChild(k);
+ const x0=r.left+r.width/2-32,y0=r.top+r.height*.35-32,x1=slot.left+slot.width/2-32,y1=slot.top+slot.height/2-32;
+ if(k.animate&&!reduce()){await k.animate([{transform:`translate(${x0}px,${y0}px) scale(.4)`,opacity:0},{transform:`translate(${x0}px,${y0-80}px) scale(1.6)`,opacity:1,offset:.35},{transform:`translate(${x1}px,${y1}px) scale(.6)`,opacity:1}],{duration:1100,easing:'cubic-bezier(.5,0,.3,1)',fill:'forwards'}).finished}
+ k.remove();if(!S.cards.includes(m.id))S.cards.push(m.id);save();MECHS.forEach((mm,i)=>$('slot'+i).classList.toggle('on',isDone(mm.id)));$('bagCount').textContent=S.cards.length;
+ $('rBadge').textContent='✔ 已完成（點我看重點卡）';el.classList.add('done');showCard(m,true)}
+function showCard(m,isNew){const p=modal(`${isNew?`<h2 class="bigtitle">取得鑰匙碎片！（${S.done.length}/5）</h2><p class="center">收下這張重點卡，它會放進你的背包。</p>`:''}
+ <div class="keycard">${KEYSVG}<div><h3>機關${m.id}・${esc(m.name)}</h3><p>${esc(m.card)}</p></div></div>
+ <div class="actions"><button class="btn" id="btnTake">${isNew?'收下！走出房間':'關閉'}</button></div>`);
+ $('btnTake').onclick=()=>{closeModal();if(isNew)backToHall(m.id)};$('btnTake').focus()}
+function showBag(){const got=MECHS.filter(m=>S.cards.includes(m.id));
+ modal(`<h2 class="bigtitle">我的重點卡</h2><div class="baglist">${got.length?got.map(m=>`<div class="keycard">${KEYSVG}<div><h3>機關${m.id}・${esc(m.name)}</h3><p>${esc(m.card)}</p></div></div>`).join(''):'<p class="empty">還沒有重點卡，快去解開機關吧！</p>'}</div><div class="actions"><button class="btn" id="btnBagClose">關閉</button></div>`);
+ $('btnBagClose').onclick=closeModal}
+$('btnBag').onclick=showBag;$('btnBag2').onclick=showBag;
+$('btnMute').onclick=()=>{muted=!muted;try{localStorage.setItem(KEY+'_mute',muted?'1':'0')}catch(e){}setMute();if(!muted)sfx.click()};
+
+/* ---------------- 大門挑戰 ---------------- */
+const GHINT={'平等權':'P87','言論自由':'P88','宗教信仰自由':'P88','選舉':'P89','罷免':'P89','擔任公職':'P89','服兵役':'P90','納稅':'P90','接受國民教育':'P90'};
+let selCard=null;
+function openGate(){S.view='gate';S.at=6;save();$('gate').classList.remove('hidden');$('gate').scrollTop=0;renderGate()}
+$('btnGateBack').onclick=()=>{sfx.click();backToHall(6)};
+function gmap(){if(Array.isArray(S.gate)){const m={};S.gate.forEach(i=>m[i]=CARDS[i].z);S.gate=m;save()}return S.gate}
+function renderGate(){const pool=$('pool'),g=gmap();pool.innerHTML='';selCard=null;['R','B','D'].forEach(z=>$('z'+z).querySelector('.got').innerHTML='');
+ if(!S.gOrd){S.gOrd=shuffle(CARDS.map((_,i)=>i));save()}
+ S.gOrd.forEach(i=>{const c=CARDS[i];const b=document.createElement('button');b.className='ccard';b.textContent=c.t;b.dataset.i=i;
+  if(g[i]){b.classList.add('placed');b.setAttribute('aria-label',c.t+'，放在「'+ZNAME[g[i]]+'」，點一下移回題目區');$('z'+g[i]).querySelector('.got').appendChild(b)}else pool.appendChild(b);bindCard(b)});
+ const left=CARDS.length-Object.keys(g).length;$('btnSubmit').disabled=left>0;$('submitInfo').textContent=left>0?`還有 ${left} 張卡片沒有放`:'全部放好了，可以送出答案！';
+ pool.classList.toggle('emptyp',left===0)}
+function bindCard(b){let st=null;
+ b.addEventListener('pointerdown',e=>{st={x:e.clientX,y:e.clientY,dx:0,dy:0,drag:false};try{b.setPointerCapture(e.pointerId)}catch(_){}});
+ b.addEventListener('pointermove',e=>{if(!st)return;st.dx=e.clientX-st.x;st.dy=e.clientY-st.y;if(!st.drag&&Math.hypot(st.dx,st.dy)>8){st.drag=true;b.classList.add('dragging')}
+  if(st.drag){b.style.transform=`translate(${st.dx}px,${st.dy}px)`;const z=targetAt(e.clientX,e.clientY);document.querySelectorAll('.zone,.pool').forEach(x=>x.classList.toggle('hot',x===z))}});
+ const end=e=>{if(!st)return;const wasDrag=st.drag;st=null;b.classList.remove('dragging');b.style.transform='';document.querySelectorAll('.zone,.pool').forEach(x=>x.classList.remove('hot'));
+  const i=+b.dataset.i,placed=!!gmap()[i];
+  if(wasDrag){const z=targetAt(e.clientX,e.clientY);if(z)place(i,z.dataset.z||null)}
+  else if(placed&&selCard&&selCard!==b){const j=+selCard.dataset.i;selCard=null;place(j,gmap()[i])}
+  else if(placed){place(i,null)}
+  else{if(selCard===b){b.classList.remove('sel');selCard=null}else{selCard&&selCard.classList.remove('sel');selCard=b;b.classList.add('sel');sfx.click()}}};
+ b.addEventListener('pointerup',end);b.addEventListener('pointercancel',()=>{st=null;b.classList.remove('dragging');b.style.transform=''});
+ b.addEventListener('click',e=>e.stopPropagation());
+ b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();const i=+b.dataset.i;if(gmap()[i])place(i,null);else{selCard&&selCard.classList.remove('sel');selCard=b;b.classList.add('sel')}}})}
+function targetAt(x,y){const el=document.elementFromPoint(x,y);return el&&(el.closest('.zone')||el.closest('.pool'))}
+document.querySelectorAll('.zone').forEach(z=>{const go=()=>{if(selCard){const i=+selCard.dataset.i;selCard=null;place(i,z.dataset.z)}};z.addEventListener('click',go);z.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
+function place(i,z){const g=gmap();if(z)g[i]=z;else delete g[i];sfx.click();save();renderGate()}
+$('btnSubmit').onclick=()=>{const g=gmap();if(Object.keys(g).length<CARDS.length)return;
+ const wrongs=CARDS.map((c,i)=>i).filter(i=>g[i]!==CARDS[i].z);
+ if(!wrongs.length){$('gateFb').innerHTML='';gateWin();return}
+ sfx.no();S.gTries=(S.gTries||0)+1;S.wrongs=(S.wrongs||0)+1;save();
+ let html=`<div class="fb no"><b>有 ${wrongs.length} 張卡片放錯了！</b><br>點一下你覺得放錯的卡片，它會回到上面的題目區，再重新放一次。</div>`;
+ if(S.gTries>=2){const ps=[...new Set(wrongs.map(i=>GHINT[CARDS[i].t]))].sort();html+=`<div class="fb tip"><b>文字提示</b><br>再翻翻課本 ${ps.map(esc).join('、')}</div>`}
+ $('gateFb').innerHTML=html;$('gateFb').scrollIntoView({behavior:'smooth',block:'nearest'})};
+async function gateWin(){stopTimer();S.finished=S.elapsed;const d=new Date();S.date=`中華民國 ${d.getFullYear()-1911} 年 ${d.getMonth()+1} 月 ${d.getDate()} 日`;S.stage='cert';save();
+ await sleep(500);sfx.win();const f=$('finale');f.classList.remove('hidden');await sleep(60);f.classList.add('open');await sleep(2600);
+ $('gate').classList.add('hidden');$('game').classList.add('hidden');await showCert();f.classList.add('hidden');f.classList.remove('open')}
+
+/* ---------------- 計時 ---------------- */
+let tick=null;
+function startTimer(){stopTimer();$('timer').textContent=fmt(S.elapsed);tick=setInterval(()=>{if(document.hidden)return;S.elapsed++;$('timer').textContent=fmt(S.elapsed);if(S.elapsed%3===0)save()},1000)}
+function stopTimer(){if(tick)clearInterval(tick);tick=null;save()}
+addEventListener('pagehide',save);
+
+/* ---------------- 證書 ---------------- */
+let certBlob=null;
+async function fontsReady(txt){try{await Promise.race([Promise.all([document.fonts.load('700 80px "LXGW WenKai TC"',txt),document.fonts.load('400 40px "LXGW WenKai TC"',txt),document.fonts.load('700 40px "Noto Sans TC"',txt)]),sleep(5000)])}catch(e){}}
+function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function keyIcon(c,x,y,s){c.save();c.translate(x,y);c.scale(s,s);c.lineWidth=3;c.strokeStyle='#3B2A20';c.fillStyle='#F4C54A';c.beginPath();c.arc(13,20,9,0,7);c.fill();c.stroke();c.fillStyle='#3B2A20';c.beginPath();c.arc(13,20,3,0,7);c.fill();c.lineWidth=4;c.lineCap='round';c.beginPath();c.moveTo(21,20);c.lineTo(36,20);c.lineTo(36,26);c.moveTo(30,20);c.lineTo(30,25);c.stroke();c.restore()}
+async function drawCert(){const p=S.player,W=1600,H=1131;const time=`${Math.floor(S.finished/60)} 分 ${S.finished%60} 秒`;
+ const H1='"LXGW WenKai TC","Noto Sans TC",sans-serif',B1='"Noto Sans TC",sans-serif';
+ await fontsReady('闖關通過證書憲法守護者之屋班級座號姓名茲證明成功闖過六個房間的機關認識人民權利與義務展現守智慧和勇氣特頒此狀以資鼓勵時間分秒答錯次數中華民國年月日'+p.cls+p.seat+p.name+S.date+time+'0123456789');
+ const cv=document.createElement('canvas');cv.width=W;cv.height=H;const c=cv.getContext('2d');
+ c.fillStyle='#FCE7CC';c.fillRect(0,0,W,H);
+ c.fillStyle='rgba(224,122,63,.10)';for(let y=30;y<H;y+=60)for(let x=30;x<W;x+=60){c.beginPath();c.arc(x,y,4,0,7);c.fill()}
+ rr(c,50,50,W-100,H-100,40);c.fillStyle='#FFFDF8';c.fill();c.lineWidth=10;c.strokeStyle='#3B2A20';c.stroke();
+ rr(c,78,78,W-156,H-156,28);c.lineWidth=4;c.strokeStyle='#E07A3F';c.setLineDash([18,12]);c.stroke();c.setLineDash([]);
+ [[120,120,'#8FD3C7'],[W-120,120,'#F4C54A'],[120,H-120,'#F4C54A'],[W-120,H-120,'#8FD3C7']].forEach(([x,y,col])=>{c.beginPath();c.arc(x,y,34,0,7);c.fillStyle=col;c.fill();c.lineWidth=6;c.strokeStyle='#3B2A20';c.stroke()});
+ for(let i=0;i<5;i++){const a=Math.PI+(i+.5)*Math.PI/5,x=W/2+Math.cos(a)*-0+(i-2)*64,y=168-Math.abs(i-2)*-0;c.beginPath();c.arc(x,y,26,0,7);c.fillStyle='#FFF3C4';c.fill();c.lineWidth=4;c.strokeStyle='#3B2A20';c.stroke();keyIcon(c,x-20,y-20,1)}
+ c.textAlign='center';c.textBaseline='alphabetic';c.fillStyle='#B4501C';c.font='700 40px '+H1;c.fillText('憲法守護者之屋',W/2,262);
+ c.fillStyle='#3B2A20';c.font='700 120px '+H1;c.fillText('闖關通過證書',W/2,400);
+ c.font='400 40px '+B1;c.fillStyle='#6A5444';c.fillText('茲證明',W/2,490);
+ const parts=[['班級',p.cls],['座號',p.seat],['姓名',p.name]];
+ c.textBaseline='alphabetic';let segs=parts.map(([l,v])=>({l,v}));c.font='400 36px '+B1;
+ const lw=segs.map(s=>{c.font='400 36px '+B1;const a=c.measureText(s.l).width;c.font='700 64px '+H1;const b=c.measureText(s.v).width;return a+18+Math.max(b,90)+16});
+ const total=lw.reduce((a,b)=>a+b,0)+70*2;let x=(W-total)/2;
+ segs.forEach((s,i)=>{c.textAlign='left';c.font='400 36px '+B1;c.fillStyle='#6A5444';c.fillText(s.l,x,600);const a=c.measureText(s.l).width;c.font='700 64px '+H1;c.fillStyle='#3B2A20';const bw=Math.max(c.measureText(s.v).width,90);c.textAlign='center';c.fillText(s.v,x+a+18+bw/2+8,600);c.strokeStyle='#E07A3F';c.lineWidth=5;c.beginPath();c.moveTo(x+a+12,618);c.lineTo(x+a+18+bw+16,618);c.stroke();x+=lw[i]+70});
+ c.textAlign='center';c.fillStyle='#3B2A20';c.font='400 40px '+B1;
+ c.fillText('成功闖過六個房間的機關，認識人民的權利與義務，',W/2,720);
+ c.fillText('展現守護憲法的智慧和勇氣，特頒此狀，以資鼓勵。',W/2,782);
+ [[W/2-235,'闖關時間　'+time,'#FFE7A3'],[W/2+235,'答錯次數　'+(S.wrongs||0)+' 次','#D6EEEA']].forEach(([cx,t,f])=>{rr(c,cx-215,840,430,76,38);c.fillStyle=f;c.fill();c.lineWidth=4;c.strokeStyle='#3B2A20';c.stroke();c.fillStyle='#3B2A20';c.font='700 36px '+B1;c.fillText(t,cx,891)});
+ c.font='400 34px '+B1;c.fillStyle='#6A5444';c.fillText(S.date,W/2,990);
+ c.save();c.translate(W-290,950);c.rotate(-.18);c.scale(.9,.9);c.strokeStyle='#C0392B';c.fillStyle='rgba(192,57,43,.08)';c.lineWidth=8;c.beginPath();c.arc(0,0,96,0,7);c.fill();c.stroke();c.lineWidth=3;c.beginPath();c.arc(0,0,80,0,7);c.stroke();
+ c.fillStyle='#C0392B';c.font='700 40px '+H1;c.textAlign='center';c.fillText('憲法',0,-6);c.fillText('守護者',0,42);c.restore();
+ c.save();c.translate(290,960);c.rotate(.12);c.scale(.85,.85);c.fillStyle='#8FD3C7';c.strokeStyle='#3B2A20';c.lineWidth=6;c.beginPath();c.moveTo(0,-90);c.lineTo(72,-66);c.lineTo(72,-10);c.bezierCurveTo(72,40,40,70,0,88);c.bezierCurveTo(-40,70,-72,40,-72,-10);c.lineTo(-72,-66);c.closePath();c.fill();c.stroke();
+ c.fillStyle='#F4C54A';c.beginPath();for(let i=0;i<10;i++){const r=i%2?18:42,a=-Math.PI/2+i*Math.PI/5;c[i?'lineTo':'moveTo'](Math.cos(a)*r,Math.sin(a)*r-6)}c.closePath();c.fill();c.lineWidth=4;c.stroke();c.restore();
+ return new Promise(r=>cv.toBlob(b=>r({blob:b,url:cv.toDataURL('image/jpeg',.92)}),'image/jpeg',.92))}
+async function showCert(){$('cert').classList.remove('hidden');const img=$('certImg');img.removeAttribute('src');
+ const {blob,url}=await drawCert();certBlob=blob;img.src=url}
+const safeName=s=>String(s).replace(/[\\/:*?"<>|\s]+/g,'');
+$('btnDl').onclick=async()=>{if(!certBlob){toast('證書還在產生中，請稍等一下');return}
+ const p=S.player,fn=`憲法守護者之屋證書_${safeName(p.cls)}_${safeName(p.seat)}號_${safeName(p.name)}.jpg`;
+ const inApp=/Line\/|FBAN|FBAV|Instagram|MicroMessenger/i.test(navigator.userAgent);
+ if(inApp){showSaveHelp();return}
+ try{const url=URL.createObjectURL(certBlob);const a=document.createElement('a');a.href=url;a.download=fn;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
+  toast('證書已下載！找不到檔案的話，請長按證書圖片儲存。')}catch(e){showSaveHelp()}};
+function showSaveHelp(){modal(`<h2 class="bigtitle">儲存證書</h2><p class="center">這個瀏覽器不能直接下載，請<b>長按下面的證書圖片</b>，選「加入照片」或「儲存影像」。用電腦的話，按右鍵選「另存圖片」。</p><img src="${$('certImg').src}" alt="闖關通過證書" style="width:100%;border-radius:10px;border:3px solid #3B2A20;-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto"><div class="actions"><button class="btn" id="btnHelpClose">好</button></div>`);$('btnHelpClose').onclick=closeModal}
+
+/* ---------------- 重新開始 ---------------- */
+function confirmReset(){modal(`<h2 class="bigtitle">確定要重新開始嗎？</h2><p class="center">這台平板上的闖關紀錄和證書資料都會被清除。</p><div class="actions"><button class="btn alt" id="rNo">取消</button><button class="btn" id="rYes">確定重新開始</button></div>`);
+ $('rNo').onclick=closeModal;$('rYes').onclick=()=>{stopTimer();S=fresh();save();closeModal();location.hash='';showStart()}}
+$('btnReset1').onclick=confirmReset;$('btnReset2').onclick=confirmReset;
+
+/* ---------------- 開始頁 ---------------- */
+const fields=['fCls','fSeat','fName'];
+try{const d=JSON.parse(localStorage.getItem(KEY+'_draft')||'{}');fields.forEach(f=>{if(d[f])$(f).value=d[f]})}catch(e){}
+fields.forEach(f=>$(f).addEventListener('input',()=>{if(f==='fSeat')$(f).value=$(f).value.replace(/\D/g,'');try{localStorage.setItem(KEY+'_draft',JSON.stringify(Object.fromEntries(fields.map(x=>[x,$(x).value]))))}catch(e){}}));
+function showStart(){['game','gate','cert','finale'].forEach(id=>$(id).classList.add('hidden'));$('start').classList.remove('hidden');
+ const has=S.player&&S.stage!=='start';$('welcome').classList.toggle('hidden',!has);$('newBox').classList.toggle('hidden',has);
+ if(has)$('welcomeText').textContent=`歡迎回來，${S.player.cls} 班 ${S.player.seat} 號 ${S.player.name}！`+(S.stage==='cert'?'你已經闖關成功囉！':`你已經拿到 ${S.done.length}/5 片鑰匙碎片。`)}
+$('startForm').addEventListener('submit',e=>{e.preventDefault();const cls=$('fCls').value.trim(),seat=$('fSeat').value.trim(),name=$('fName').value.trim();
+ let err='';if(!cls)err='請輸入班級';else if(!seat)err='請輸入座號';else if(!/^\d{1,2}$/.test(seat)||+seat<1)err='座號請輸入 1～99 的數字';else if(!name)err='請輸入姓名';
+ $('formErr').textContent=err;if(err){sfx.no();return}
+ S=fresh();S.player={cls,seat:String(+seat),name};S.stage='play';save();sfx.open();enterGame()});
+$('btnContinue').onclick=()=>{sfx.click();if(S.stage==='cert'){$('start').classList.add('hidden');showCert()}else enterGame()};
+function enterGame(){$('start').classList.add('hidden');$('cert').classList.add('hidden');$('game').classList.remove('hidden');
+ $('who').textContent=`${S.player.cls} 班 ${S.player.seat} 號　${S.player.name}`;
+ const r=S.at?ROOMS[S.at-1]:null;K=r?{x:r.cx,y:CM}:{x:.8,y:CM};face=1;kid.style.opacity=1;refresh();startTimer();
+ if(S.view==='room'&&S.at&&S.at<6){kid.style.opacity=0;openRoom(S.at)}else if(S.view==='gate'&&gateOpen()){kid.style.opacity=0;openGate()}
+ else if(!S.done.length&&!Object.keys(S.qi).length)introTip()}
+function introTip(){modal(`<h2 class="bigtitle">歡迎來到憲法守護者之屋！</h2>
+ <div class="keycard" style="background:#FFF3C4">${KEYSVG}<div><h3>怎麼玩？</h3><p>① 點一扇門，小朋友就會沿著走廊走過去。<br>② 進到房間後，點機關開始答題。<br>③ 機關1～5可以自由選擇順序，答錯兩次會出現提示！<br>④ 集滿 5 片鑰匙碎片，第 6 間「大門挑戰」就會開鎖。</p></div></div>
+ <div class="actions"><button class="btn" id="btnGo">出發！</button></div>`);$('btnGo').onclick=closeModal}
+
+setMute();
+if(S.stage==='start'||!S.player)showStart();else showStart();
+}
+</script>
+</body>
+</html>
